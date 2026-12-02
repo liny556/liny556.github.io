@@ -14,7 +14,7 @@ Open to collaborations! Feel free to reach out if our research interests align.
 - **Computational Statistics:** Monte Carlo Methods, Bayesian Inference.
 - **Statistical Machine Learning:** Learning Theory, Probabilistic Modeling, Uncertainty Quantification.
 
-Broadly, I am interested in developing principled methods at the intersection of statistics, machine learning, and optimization, with a focus on learning and decision-making under uncertainty.
+My broader goal is to bridge methodological advances with practical applications, particularly in modern machine learning, data-driven operations, and large-scale decision systems.
 
 ## Publications
 <b>[1] Accelerating Discrete Langevin Samplers via Continuous Intermediates</b> [[OpenReview](https://openreview.net/forum?id=Rgs15piXcl)]<br/>
@@ -25,6 +25,6 @@ Broadly, I am interested in developing principled methods at the intersection of
 ## News
 
 - **[Dec. 2026]** One paper accepted to AAAI 2027.
-- **[May. 2026]** One paper accepted to ProML 2026 Workshop.
+- **[May 2026]** One paper accepted to ProML 2026 Workshop.
 - **[Apr. 2026]** One paper accepted to ICML 2026.
 - **[Nov. 2024]** The website is built.
