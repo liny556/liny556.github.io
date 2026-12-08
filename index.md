@@ -17,7 +17,7 @@ Open to collaborations! Feel free to reach out if our research interests align.
 My broader goal is to bridge methodological advances with practical applications, particularly in modern machine learning, data-driven operations, and large-scale decision systems.
 
 ## Publications
-<b>[1] Accelerating Discrete Langevin Samplers via Continuous Intermediates</b> [[OpenReview](https://openreview.net/forum?id=Rgs15piXcl)]<br/>
+<b>[1] Accelerating Discrete Langevin Samplers via Continuous Intermediates</b> [[Arxiv](https://arxiv.org/pdf/2612.09123)]<br/>
 *<u>Guangyu Li</u> and Ruqi Zhang* , AAAI 2027, ProML 2026 Workshop. <br/>
 <b>[2] Understanding Generalization and Forgetting in In-Context Continual Learning</b> [[Arxiv](http://arxiv.org/abs/2605.28705)] <br/>
 *<u>Guangyu Li</u>, Meng Ding and Lijie Hu*, ICML 2026. <br/>
