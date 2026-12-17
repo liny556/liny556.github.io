@@ -4,7 +4,7 @@ layout: homepage
 
 ## Welcome!
 
-Hi! My name is Guangyu Li. I am a first-year PhD student in the Department of Industrial Engineering and Decision Analytics (IEDA) at the Hong Kong University of Science and Technology (HKUST)，advised by Yi Chen. Previously, I received my B.S. in Statistics from the University of Science and Technology of China (USTC).
+Hi! My name is Guangyu Li. I am a first-year PhD student in the Department of Industrial Engineering and Decision Analytics (IEDA) at the Hong Kong University of Science and Technology (HKUST), advised by Yi Chen. Previously, I received my B.S. in Statistics from the University of Science and Technology of China (USTC).
 
 Open to collaborations! Feel free to reach out if our research interests align.
 
