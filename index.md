@@ -22,7 +22,7 @@ My broader goal is to bridge methodological advances with practical applications
 <b>[2] Understanding Generalization and Forgetting in In-Context Continual Learning</b> [[Arxiv](http://arxiv.org/abs/2605.28705)] <br/>
 *<u>Guangyu Li</u>, Meng Ding and Lijie Hu*, ICML 2026. <br/>
 <b>[3] How Communication Shapes Convergence and Generalization in Decentralized Training: A Feature Learning Perspective</b> [[Arxiv]] <br/>
-*<u>Guangyu Li</u>, Meng Ding, Youming Tao, Shaopeng Fu, Yi Chen and Di Wang*, ICLR 2026. <br/>
+*<u>Guangyu Li</u>, Meng Ding, Youming Tao, Shaopeng Fu, Yi Chen and Di Wang*, ICLR 2027. <br/>
 
 ## News
 
