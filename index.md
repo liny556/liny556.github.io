@@ -21,7 +21,7 @@ My broader goal is to bridge methodological advances with practical applications
 *<u>Guangyu Li</u> and Ruqi Zhang* , AAAI 2027, ProML 2026 Workshop. <br/>
 <b>[2] Understanding Generalization and Forgetting in In-Context Continual Learning</b> [[Arxiv](http://arxiv.org/abs/2605.28705)] <br/>
 *<u>Guangyu Li</u>, Meng Ding and Lijie Hu*, ICML 2026. <br/>
-<b>[3] How Communication Shapes Convergence and Generalization in Decentralized Training: A Feature Learning Perspective</b> [[Arxiv]] <br/>
+<b>[3] How Communication Shapes Convergence and Generalization in Decentralized Training: A Feature Learning Perspective</b> [[Arxiv](https://arxiv.org/pdf/2612.37375)] <br/>
 *<u>Guangyu Li</u>, Meng Ding, Youming Tao, Shaopeng Fu, Yi Chen and Di Wang*, ICLR 2027. <br/>
 
 ## News
